@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+*.log
+qr-codes/
+.DS_Store
+.claude/
