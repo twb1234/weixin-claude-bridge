@@ -2,6 +2,7 @@
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Node](https://img.shields.io/badge/node-%3E%3D22-green.svg)](https://nodejs.org)
+[![Author](https://img.shields.io/badge/author-twb1234-orange.svg)](https://github.com/twb1234)
 
 将 Claude / DeepSeek 等 AI 大模型接入微信个人号。基于微信官方 iLink Bot API，不依赖 OpenClaw Gateway。
 

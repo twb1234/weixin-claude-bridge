@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Connect Claude AI to WeChat via the official iLink Bot API",
   "license": "MIT",
-  "author": "",
+  "author": "twb1234",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
